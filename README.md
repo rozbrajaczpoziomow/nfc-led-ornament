@@ -17,12 +17,12 @@ at least, in theory. I never tested any of this ;p
 
 ### Cost (per JLCPCB)
 As this is a 2-layer PCB (LEDs + NFC functionality on one side, everything else on the other to make the front look nicer), you can't get Economic PCB assembly for both sides, so this comes out a bit expensive:  
-![PCB+Standard PCBA cost](dual-layer assembly cost.png)  
+![PCB and Standard PCBA cost](dual-layer assembly cost.png)  
 
 However, if you want to just get the back-side assembled (which has way more components), and do front-side assembly+component sourcing yourself, it comes out to ~half the price:  
-![PCB+Back-side economic PCBA cost](back-side assembly cost.png)
+![PCB and Back-side economic PCBA cost](back-side assembly cost.png)
 
 Here's a full correct JLCPCB component BOM, as they do a pretty bad job matching the ICs:  
-![Fully matched JLCPCB BOM][fully matched JLCPCB bom.png]  
+![Fully matched JLCPCB BOM](fully matched JLCPCB bom.png)  
 
 Gerbers, BOM+positions are in `production/`, with a manually-matched back-side BOM also there.  
