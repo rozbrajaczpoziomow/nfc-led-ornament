@@ -6,7 +6,7 @@
 ### Functionality
 With no external power, this functions as an NFC card with an LED that lights up whenever its used.
 
-With external 5V power, this still functions as an NFC card, though with better transmit power, and an LED chaser that is active when the NFC chip detects an NFC field nearby.
+With external 5V power, this still functions as an NFC card, though with better Tx power, and an LED chaser in an infinity-esque pattern that is active when the NFC chip detects an NFC field nearby.
 
 at least, in theory. I never tested any of this ;p
 
